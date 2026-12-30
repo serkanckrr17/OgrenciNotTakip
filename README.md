@@ -15,7 +15,7 @@ Bu proje, C# programlama dili kullanılarak geliştirilmiş basit bir konsol tab
 - Öğrencileri not ortalamasına göre büyükten küçüğe sıralama.
 - Sınıfın genel not ortalamasını hesaplama.
 - 50 ve üzeri ortalamaya sahip öğrencilerin sayısını bulma.
-
+- İsimle öğrenci arama.
 Kullanılan Teknolojiler
 
 - C#
